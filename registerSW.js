@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/gan-iris-app/sw.js', { scope: '/gan-iris-app/' })})}
